@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0908,100:D4AF37&height=190&section=header&text=Mihret%20Yirga&fontColor=F4F1EA&fontSize=52&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20AI%20%2F%20ML&descAlignY=60&descSize=18" alt="Mihret Yirga" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0908,100:D4AF37&height=190&section=header&text=Mihret%20Yirga&fontColor=F4F1EA&fontSize=52&fontAlignY=38&desc=Full-Stack%20Software%20Engineer&descAlignY=60&descSize=18" alt="Mihret Yirga" />
 
 <a href="https://github.com/mah12-ops">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1400&color=D4AF37&center=true&vCenter=true&width=640&height=30&lines=Building+web+and+mobile+products+end+to+end;Adding+AI+and+ML+where+it+creates+real+value;Open+to+full-time+software+engineering+roles" alt="Typing animation" />
@@ -46,13 +46,12 @@ Transfer learning · CNNs · scikit-learn · RAG · embeddings · LLM APIs · mo
 ![](https://skillicons.dev/icons?i=git,github,vercel,postman&theme=dark)
 
 ---
-
 ## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mah12-ops&show_icons=true&hide_border=false&bg_color=0A0908&border_color=2E2A22&title_color=D4AF37&text_color=C9C2B4&icon_color=D4AF37&ring_color=D4AF37" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mah12-ops&layout=compact&hide_border=false&bg_color=0A0908&border_color=2E2A22&title_color=D4AF37&text_color=C9C2B4" alt="Top languages" />
+<img height="165" src="https://YOUR-STATS-DOMAIN/api?username=mah12-ops&show_icons=true&count_private=true&bg_color=0A0908&border_color=2E2A22&title_color=D4AF37&text_color=C9C2B4&icon_color=D4AF37&ring_color=D4AF37" alt="GitHub stats" />
+<img height="165" src="https://YOUR-STATS-DOMAIN/api/top-langs/?username=mah12-ops&layout=compact&bg_color=0A0908&border_color=2E2A22&title_color=D4AF37&text_color=C9C2B4" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=mah12-ops&background=0A0908&stroke=2E2A22&ring=D4AF37&fire=D4AF37&currStreakNum=F4F1EA&sideNums=F4F1EA&currStreakLabel=D4AF37&sideLabels=C9C2B4&dates=8E867C&border=2E2A22" alt="Contribution streak" />
 
@@ -60,20 +59,10 @@ Transfer learning · CNNs · scikit-learn · RAG · embeddings · LLM APIs · mo
 
 ### Contribution calendar
 
-<img src="https://ghchart.rshah.org/D4AF37/mah12-ops" alt="Daily contribution calendar" width="100%" />
+<img src="https://ghchart.rshah.org/mah12-ops" alt="Daily contribution calendar" width="100%" />
 
 ### Contribution activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mah12-ops&bg_color=0A0908&color=D4AF37&line=D4AF37&point=F4F1EA&area=true&area_color=D4AF37&hide_border=true" alt="Contribution activity graph" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-**Let's build something that matters.** · [mihretyirga7@gmail.com](mailto:mihretyirga7@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,100:0A0908&height=90&section=footer" alt="" />
+<img src="https://raw.githubusercontent.com/mah12-ops/mah12-ops/output/snake-dark.svg" alt="Contribution snake" width="100%" />
 
 </div>
