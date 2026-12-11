@@ -49,9 +49,6 @@ Transfer learning · CNNs · scikit-learn · RAG · embeddings · LLM APIs · mo
 
 <div align="center">
 
-<img height="165" src="https://YOUR-STATS-DOMAIN/api?username=mah12-ops&show_icons=true&count_private=true&bg_color=0A0908&border_color=2E2A22&title_color=D4AF37&text_color=C9C2B4&icon_color=D4AF37&ring_color=D4AF37" alt="GitHub stats" />
-<img height="165" src="https://YOUR-STATS-DOMAIN/api/top-langs/?username=mah12-ops&layout=compact&bg_color=0A0908&border_color=2E2A22&title_color=D4AF37&text_color=C9C2B4" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=mah12-ops&background=0A0908&stroke=2E2A22&ring=D4AF37&fire=D4AF37&currStreakNum=F4F1EA&sideNums=F4F1EA&currStreakLabel=D4AF37&sideLabels=C9C2B4&dates=8E867C&border=2E2A22" alt="Contribution streak" />
 
 
