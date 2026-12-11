@@ -21,38 +21,11 @@
 
 I'm a full-stack software engineer who builds web and mobile products end to end, from responsive interfaces to REST APIs, authentication and databases. I add machine learning and LLM features where they create real value.
 
-- 🎓 Dual-degree student (BSc Software Engineering and BSc Management), Haramaya University, graduating 2028
 - 📍 Addis Ababa, Ethiopia
 - 🔭 Currently building **AgriMind AI** and **Ezil Platform**
 - 💼 Open to full-time roles and product collaborations
 
----
 
-## 💼 Experience
-
-| Period | Role | Where |
-|---|---|---|
-| Aug 2026 – Dec 2026 | Software Development Intern | **Everline Technologies**: features across frontend and backend of a live platform used by real clients |
-| Dec 2025 – Feb 2026 | Software Development Intern | **CodeAlpha**: academic management web application |
-| Aug 2025 – Oct 2025 | Software Development Intern | **Codeveda**: WebRTC real-time collaboration application |
-| Ongoing | Project Team Head | **CCI Student Association, Haramaya University**: organizes hackathons and workshops for students |
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| **AgriMind AI** *(private)* | Full-stack AI agriculture platform: ResNet18 tomato disease classifier (transfer learning, 4,500 images) plus a RAG assistant with document upload and embeddings | Next.js, TypeScript, FastAPI, PostgreSQL, PyTorch |
-| **Plan-et-AI** | AI-assisted project planning platform with a Go backend API, deployed as a live service | Go (Gin), PostgreSQL, Next.js |
-| **Ezil Platform** *(private)* | Multi-tenant platform modernizing Ethiopian Equb and Edir groups, with authentication, role-based access control and payment workflows | Next.js, TypeScript, Supabase |
-| [**CodeNarrator AI**](https://code-narrator-ai.vercel.app/) | Developer tool that explains unfamiliar code, proposes safer refactors and drafts repository docs | React, Node.js, MySQL |
-| [**Symptom Tracker AI**](https://github.com/mah12-ops/Symptom_Tracker_Ai) | Guided symptom flow, mood journaling and LLM-backed follow-ups | React, Node.js, OpenRouter |
-| [**Grad App**](https://github.com/mah12-ops/Grad_app) | Graduation social app with memories, messages, printable cards and keepsake exports | Flutter, Dart |
-
-More on my [portfolio](https://mahh-portfolio.vercel.app): AquaCommerce, Code Sentinel, WebRTC Collab and the Design Arch blog.
-
----
 
 ## 🧰 Tech Stack
 
@@ -82,6 +55,16 @@ Transfer learning · CNNs · scikit-learn · RAG · embeddings · LLM APIs · mo
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mah12-ops&layout=compact&hide_border=false&bg_color=0A0908&border_color=2E2A22&title_color=D4AF37&text_color=C9C2B4" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=mah12-ops&background=0A0908&stroke=2E2A22&ring=D4AF37&fire=D4AF37&currStreakNum=F4F1EA&sideNums=F4F1EA&currStreakLabel=D4AF37&sideLabels=C9C2B4&dates=8E867C&border=2E2A22" alt="Contribution streak" />
+
+<br/>
+
+### Contribution calendar
+
+<img src="https://ghchart.rshah.org/D4AF37/mah12-ops" alt="Daily contribution calendar" width="100%" />
+
+### Contribution activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mah12-ops&bg_color=0A0908&color=D4AF37&line=D4AF37&point=F4F1EA&area=true&area_color=D4AF37&hide_border=true" alt="Contribution activity graph" width="100%" />
 
 </div>
 
