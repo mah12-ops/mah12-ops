@@ -46,7 +46,6 @@ Transfer learning · CNNs · scikit-learn · RAG · embeddings · LLM APIs · mo
 ![](https://skillicons.dev/icons?i=git,github,vercel,postman&theme=dark)
 
 ---
-## 📊 GitHub Activity
 
 <div align="center">
 
@@ -55,14 +54,5 @@ Transfer learning · CNNs · scikit-learn · RAG · embeddings · LLM APIs · mo
 
 <img src="https://streak-stats.demolab.com?user=mah12-ops&background=0A0908&stroke=2E2A22&ring=D4AF37&fire=D4AF37&currStreakNum=F4F1EA&sideNums=F4F1EA&currStreakLabel=D4AF37&sideLabels=C9C2B4&dates=8E867C&border=2E2A22" alt="Contribution streak" />
 
-<br/>
-
-### Contribution calendar
-
-<img src="https://ghchart.rshah.org/mah12-ops" alt="Daily contribution calendar" width="100%" />
-
-### Contribution activity
-
-<img src="https://raw.githubusercontent.com/mah12-ops/mah12-ops/output/snake-dark.svg" alt="Contribution snake" width="100%" />
 
 </div>
